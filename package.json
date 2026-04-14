@@ -1,0 +1,37 @@
+{
+  "name": "seedance-animation",
+  "version": "1.0.0",
+  "description": "Claude Code skill to generate seamless 5-second loop animations using Seedance 2.0 via KIE.AI",
+  "keywords": [
+    "claude-code",
+    "claude-skill",
+    "seedance",
+    "kie-ai",
+    "video-generation",
+    "animation",
+    "loop-animation",
+    "ai-video"
+  ],
+  "homepage": "https://github.com/kevinrivm/seedance-animation#readme",
+  "bugs": {
+    "url": "https://github.com/kevinrivm/seedance-animation/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kevinrivm/seedance-animation.git"
+  },
+  "license": "MIT",
+  "author": "kevinrivm",
+  "bin": {
+    "seedance-animation": "./bin/install.js"
+  },
+  "files": [
+    "bin/",
+    "skill/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
